@@ -1,4 +1,4 @@
-## Hi, Muhammad Haris 👋
+## Hi, I'm Muhammad Haris 👋
 
 BS Software Engineering Student at Federal Urdu University islamabad (FUUAST).
 
