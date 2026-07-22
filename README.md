@@ -1,16 +1,32 @@
-## Hi there 👋
+## Hi, Muhammad Haris 👋
 
-<!--
-**haris-ai-dev/haris-ai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+BS Software Engineering Student at Federal Urdu University islamabad (FUUAST).
 
-Here are some ideas to get you started:
+Currently Learning
+- Python
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms (DSA)
+- Git & GitHub
+- SQL
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Goals
+- Become an AI engineer
+- Build real-world AI projects
+- Contribute to open-source project
+- keep learning and improving every day
+
+Skills
+- Python
+- Git
+- GitHub
+
+Currently Working On
+- Python Projects
+- DSA Practice
+- Building my GitHub Portfolio
+
+Connect with me 
+- LinkedIn:
+
+Thanks for visiting my profile!
